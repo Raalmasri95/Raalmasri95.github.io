@@ -2,12 +2,12 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Rashed Almasri</title>
-    <link>https://raalmasri95.github.io/</link>
+    <link>https://rashedalmasri.netlify.app/</link>
     <description>Recent content on Rashed Almasri</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 Rashed Almasri</copyright>
-    <atom:link href="https://raalmasri95.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://rashedalmasri.netlify.app/index.xml" rel="self" type="application/rss+xml" />
     
   </channel>
 </rss>
