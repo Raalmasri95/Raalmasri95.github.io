@@ -19,5 +19,15 @@
       
     </item>
     
+    <item>
+      <title>Wildlife</title>
+      <link>https://raalmasri95.github.io/photography/wildlife/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://raalmasri95.github.io/photography/wildlife/</guid>
+      <description>&lt;div class=&#34;width-patch&#34;&gt;&lt;/div&gt;&#xA;&lt;div class=&#34;gallery&#34;&gt;&#xA;  &#xA;  &lt;img src=&#34;featured.jpg&#34; class=&#34;grid-w50 md:grid-w33&#34; alt=&#34;Cover shot&#34; /&gt;&#xA;  &lt;img src=&#34;photo1.jpg&#34; class=&#34;grid-w50 md:grid-w33&#34; alt=&#34;Description 1&#34; /&gt;&#xA;  &lt;img src=&#34;photo2.jpg&#34; class=&#34;grid-w50 md:grid-w33&#34; alt=&#34;Description 2&#34; /&gt;&#xA;&lt;/div&gt;</description>
+      
+    </item>
+    
   </channel>
 </rss>
